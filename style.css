@@ -1,6 +1,18 @@
+body {
+    height: 3000px; 
+}
 
-html::-webkit-scrollbar {
-    width: 24px; 
+::-webkit-scrollbar {
+    width: 35px;
+}
+
+::-webkit-scrollbar-button {
+    display: none;
+}
+
+::-webkit-scrollbar-track {
+    margin: 0;
+    background: #f1f1f1;
 }
 
 
