@@ -11,8 +11,9 @@ html::-webkit-scrollbar-track {
 }
         
 html::-webkit-scrollbar-thumb {
-    border-radius: 8px;
-  background-image: .icon("../images/The_cat_is_reading_a_book_I_1764829089.svg");
+    width: 200px;
+    height: 164px;
+    background-image: .icon("../images/The_cat_is_reading_a_book_I_1764829089.svg");
     background-position:center center;
     background-repeat: no-repeat;
     background-size: 35px;
